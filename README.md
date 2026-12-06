@@ -1,5 +1,9 @@
 # One Egg, One Legendary Breakfast
 
+[![make.fun · u-mfnakmal-one-egg-one-legendary-breakfast-92906f22](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/dewikagura/one-egg-legendary-breakfast/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/dewikagura/one-egg-legendary-breakfast/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-One%20Egg%2C%20One%20Legendary%20Breakfast-orange)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 [![Reward $2](https://img.shields.io/badge/reward-%242%20%C2%B7%205%20places-green)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 [![Deadline](https://img.shields.io/badge/deadline-6%20Dec%202026%2023%3A10%20WIB-red)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
